@@ -40,3 +40,11 @@ create your new gem:
     git remote add origin git@github.com:justin-yesware/${GEM}.git
     git push -u origin master
 
+Once you've created your gem and have gotten it to a state that you're ready to
+release it, you can use the _release_ task via rake to publish your gem to 
+gemfury and to push a tag of it to github: 
+
+    bundle exec rake release
+
+This will tag your repository with the release number (v1.0.0), build your gem 
+into the pkg directory, push the tag to github and push the gem to gemfury.
